@@ -11,6 +11,7 @@ function closeMenu(returnFocus = false) {
 menuButton.addEventListener('click', () => {
   const open = !sidebar.classList.contains('is-open');
   sidebar.classList.toggle('is-open', open);
+  if (open) sidebar.querySelector('.nav a.active')?.focus({preventScroll:true});
   menuButton.setAttribute('aria-expanded', String(open));
   menuButton.querySelector('.menu-label').textContent = open ? 'Close' : 'Menu';
 });
@@ -21,12 +22,13 @@ document.addEventListener('keydown', event => {
 document.addEventListener('click', event => {
   if (!sidebar.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
 });
-const mobileQuery = window.matchMedia('(max-width: 900px)');
+const mobileQuery = window.matchMedia('(max-width: 980px)');
 mobileQuery.addEventListener('change', () => closeMenu());
+if (document.body.classList.contains('home')) {
 const sections = navLinks.map(link => document.querySelector(link.getAttribute('href')));
 let framePending = false;
 function updateNavigation() {
-  const offset = mobileQuery.matches ? 130 : 160;
+  const offset = mobileQuery.matches ? 88 : 110;
   let active = sections[0].id;
   for (const section of sections) if (section.getBoundingClientRect().top <= offset) active = section.id;
   if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 8) active = 'contact';
@@ -45,3 +47,8 @@ window.addEventListener('resize', updateNavigation);
 window.addEventListener('load', updateNavigation);
 updateNavigation();
 document.getElementById('year').textContent = String(new Date().getFullYear());
+
+}
+document.addEventListener('focusin', event=>{
+  if (mobileQuery.matches && !sidebar.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
+});

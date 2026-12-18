@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#11172a">
+<title>Mobile robot, gripper design and Quanser testbed | Navid Golchin</title>
+<meta name="description" content="I built a robot on commission for a FIRST Tech Challenge student and designed its two-finger gripper. Also featured is my work on UNC Charlotte’s Quanser testbed.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/SpaceGrotesk_700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="portfolio.css"><link rel="stylesheet" href="assets/style.css">
+<script src="assets/main.js" defer></script><script src="portfolio.js" defer></script>
+</head>
+<body class="study workshop">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mobile-header"><a href="index.html#home"><img src="assets/navid-golchin.jpg" width="104" height="104" alt="">Navid Golchin</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="sidebar"><span class="menu-label">Menu</span><svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button></header>
+<aside class="sidebar" id="sidebar" aria-label="Profile and navigation">
+<a class="profile" href="index.html#home"><img src="assets/navid-golchin.jpg" width="104" height="104" alt=""><span>Navid Golchin</span></a>
+<p class="sidebar-role">Ph.D. Candidate &amp; Instructor</p>
+<div class="social-links"><a href="https://www.linkedin.com/in/ngolchin/" title="LinkedIn" aria-label="LinkedIn">in</a><a href="https://github.com/navid1995g" title="GitHub" aria-label="GitHub">GH</a><a href="https://scholar.google.com/citations?user=bq5Cf8UAAAAJ&amp;hl=en" title="Google Scholar" aria-label="Google Scholar">GS</a><a href="mailto:mgolchin@charlotte.edu" title="Email" aria-label="Email Navid">@</a></div>
+<nav class="nav" aria-label="Main navigation"><a href="index.html#home">Home</a><a href="index.html#projects" class="active" aria-current="location">Projects</a><a href="index.html#about">About</a><a href="index.html#resume">Full CV</a><a href="index.html#publications">Publications</a><a href="index.html#teaching">Teaching &amp; service</a><a href="index.html#contact">Contact</a></nav>
+<div class="sidebar-footer"><a href="assets/Navid-Golchin-Resume.pdf" download="Navid_Golchin_CV.pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 13h8M8 17h6"/></svg> Download full CV</a><span>Charlotte, North Carolina</span></div>
+</aside>
+<main id="main" tabindex="-1">
+<header id="top"><div class="wrap toplinks"><a href="index.html#projects" class="brand">All projects</a>
+ <nav aria-label="Project pages"><a href="soft-robotics.html">Soft robots</a><a href="robotics.html" aria-current="page">Mobile robots</a><a href="hardware.html">Test rigs</a><a href="traffic-control.html">Traffic</a><a href="shuttle-pilot.html">Shuttle</a></nav>
+ <a class="pdf" href="assets/Navid_Golchin_Portfolio.pdf" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 13h8M8 17h6"/></svg>Portfolio PDF</a></div></header>
+<section class="hero" id="ftc"><div class="wrap pair">
+  <div class="intro">
+    <div class="kicker">Commissioned project &nbsp;/&nbsp; 2025</div>
+    <h1>Robot build &amp;<br><em>gripper design</em></h1>
+    <p>I built this robot and designed its two-finger gripper as a paid project for a student in FIRST Tech Challenge. I also mentored the student informally.</p>
+    <p class="mechanism">Meshing gears keep the jaws in sync. Two links on each side guide the fingertips toward the center as the gripper closes.</p>
+    <div class="buttons"><a class="primary" href="#quanser">Watch the Quanser cars <span aria-hidden="true">↓</span></a></div>
+  </div>
+  <figure class="showcase">
+    <div class="robot-frame">
+      <img id="robot-detail" src="assets/gripper.jpg" alt="Close view of the orange gripper, with teeth between the two sides, four links and black pads at the fingertips.">
+      <img id="robot-full" src="assets/mobile-robot.jpg" alt="The assembled robot with its gripper mounted above the chassis, slide mechanism, control hub and four Mecanum wheels." hidden>
+    </div>
+    <div class="switch photo-switch" role="group" aria-label="Robot photographs">
+      <button type="button" data-robot="detail" aria-pressed="true">Gripper detail</button>
+      <button type="button" data-robot="full" aria-pressed="false">Whole robot</button>
+    </div>
+    <figcaption id="robot-note" aria-live="polite">The center opening exposes the gear teeth. The black pads at the fingertips make contact with the object.</figcaption>
+  </figure>
+</div></section>
+<section class="chapter wrap" id="quanser" aria-labelledby="q-title">
+  <div class="kicker">UNC Charlotte &nbsp;/&nbsp; Vehicle controls</div>
+  <h2 id="q-title">Quanser vehicle testbed</h2>
+  <p class="prose">At UNC Charlotte, I integrated sensors, controllers and embedded hardware on a fleet of small Quanser vehicles. The testbed let us study how multiple vehicles coordinate their movements and avoid obstacles.</p>
+  <div class="track-grid">
+    <figure><video controls playsinline muted preload="none" poster="assets/quanser-track.jpg" aria-label="Silent overhead view of several Quanser cars on the indoor test track"><source src="assets/quanser-track.mp4" type="video/mp4"></video>
+      <figcaption><strong>Full circuit</strong>Follow the cars around the center islands and through the narrow section of the track.</figcaption></figure>
+    <figure><video controls playsinline muted preload="none" poster="assets/quanser-bend.jpg" aria-label="Silent close view of two Quanser vehicles following the same curve"><source src="assets/quanser-bend.mp4" type="video/mp4"></video>
+      <figcaption><strong>Through the bend</strong>Watch the second vehicle enter the turn as the first one rounds the curve.</figcaption></figure>
+  </div>
+</section>
+<footer id="contact"><div class="wrap"><div class="ft"><div><a class="brand" href="index.html"><img width="32" height="24" src="assets/mark.svg" alt="">Navid Golchin</a><p>Charlotte, North Carolina</p></div><div class="links"><a href="mailto:mgolchin@charlotte.edu">mgolchin@charlotte.edu</a><a href="https://www.linkedin.com/in/ngolchin/" target="_blank" rel="noopener">LinkedIn</a><a href="assets/Navid_Golchin_Portfolio.pdf" download>Download portfolio</a></div></div><p class="next">Next project &nbsp; / &nbsp; <a href="hardware.html">Actuation and sensing labs</a></p></div></footer>
+</main></body></html>

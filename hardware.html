@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#11172a">
+<title>Mechatronics lab equipment | Navid Golchin</title>
+<meta name="description" content="Explore a linear actuator rig, two pneumatic mechanisms and a moving microphone for acoustic distance measurement at UNC Charlotte.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/SpaceGrotesk_700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="portfolio.css"><link rel="stylesheet" href="assets/style.css">
+<script src="assets/main.js" defer></script><script src="portfolio.js" defer></script>
+</head>
+<body class="study workshop">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mobile-header"><a href="index.html#home"><img src="assets/navid-golchin.jpg" width="104" height="104" alt="">Navid Golchin</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="sidebar"><span class="menu-label">Menu</span><svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button></header>
+<aside class="sidebar" id="sidebar" aria-label="Profile and navigation">
+<a class="profile" href="index.html#home"><img src="assets/navid-golchin.jpg" width="104" height="104" alt=""><span>Navid Golchin</span></a>
+<p class="sidebar-role">Ph.D. Candidate &amp; Instructor</p>
+<div class="social-links"><a href="https://www.linkedin.com/in/ngolchin/" title="LinkedIn" aria-label="LinkedIn">in</a><a href="https://github.com/navid1995g" title="GitHub" aria-label="GitHub">GH</a><a href="https://scholar.google.com/citations?user=bq5Cf8UAAAAJ&amp;hl=en" title="Google Scholar" aria-label="Google Scholar">GS</a><a href="mailto:mgolchin@charlotte.edu" title="Email" aria-label="Email Navid">@</a></div>
+<nav class="nav" aria-label="Main navigation"><a href="index.html#home">Home</a><a href="index.html#projects" class="active" aria-current="location">Projects</a><a href="index.html#about">About</a><a href="index.html#resume">Full CV</a><a href="index.html#publications">Publications</a><a href="index.html#teaching">Teaching &amp; service</a><a href="index.html#contact">Contact</a></nav>
+<div class="sidebar-footer"><a href="assets/Navid-Golchin-Resume.pdf" download="Navid_Golchin_CV.pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 13h8M8 17h6"/></svg> Download full CV</a><span>Charlotte, North Carolina</span></div>
+</aside>
+<main id="main" tabindex="-1">
+<header id="top"><div class="wrap toplinks"><a href="index.html#projects" class="brand">All projects</a>
+ <nav aria-label="Project pages"><a href="soft-robotics.html">Soft robots</a><a href="robotics.html">Mobile robots</a><a href="hardware.html" aria-current="page">Test rigs</a><a href="traffic-control.html">Traffic</a><a href="shuttle-pilot.html">Shuttle</a></nav>
+ <a class="pdf" href="assets/Navid_Golchin_Portfolio.pdf" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 13h8M8 17h6"/></svg>Portfolio PDF</a></div></header>
+<section class="hero" id="spring"><div class="wrap pair">
+  <div class="intro">
+    <div class="kicker">UNC Charlotte &nbsp;/&nbsp; Mechatronics</div>
+    <h1>Actuation<br><em>&amp; sensing labs</em></h1>
+    <p>I developed 12 undergraduate mechatronics projects at UNC Charlotte. Students trace a command from the controller to the mechanism and see how sensors capture its response.</p>
+    <p class="mechanism">Select a number to follow the force from the linear actuator through the load cell to the spring.</p>
+    <div class="buttons"><a class="primary" href="#pneumatics">Watch the mechanisms <span aria-hidden="true">↓</span></a><a class="ghost" href="#acoustics">Explore the sound lab</a></div>
+  </div>
+  <figure class="showcase">
+    <div class="pin-frame" role="group" aria-label="Explore the linear actuator rig">
+      <img src="assets/spring.jpg" width="1536" height="1152" alt="A linear actuator, inline load cell and compression spring between two end plates on an aluminum base. An Arduino and driver board sit in front.">
+      <button class="pin" style="--x:33%;" type="button" data-part="0" aria-label="1. Linear actuator" aria-pressed="true">1</button>
+      <button class="pin" style="--x:68.5%;" type="button" data-part="1" aria-label="2. Load cell" aria-pressed="false">2</button>
+      <button class="pin" style="--x:79.8%;" type="button" data-part="2" aria-label="3. Compression spring" aria-pressed="false">3</button>
+    </div>
+    <figcaption class="part-note" aria-live="polite" aria-atomic="true"><strong id="part-name">1 &nbsp; Linear actuator</strong><span id="part-note">The actuator body rests in the center support. Its rod extends to the right, toward the spring.</span></figcaption>
+  </figure>
+</div></section>
+<section class="chapter wrap" id="pneumatics" aria-labelledby="p-title">
+  <div class="kicker">Pneumatics &nbsp;/&nbsp; Lab demonstrations</div>
+  <h2 id="p-title">How a cylinder lifts a tray or swings an arm</h2>
+  <p class="prose">Both mechanisms use compressed air to move a piston. The arrangement of the joints determines whether the tray stays level or the arm swings through an arc.</p>
+  <div class="air-grid">
+    <figure><video controls playsinline muted preload="none" poster="assets/lift-poster.jpg" aria-label="Silent demonstration of a pneumatic cylinder moving the links of a tray lift"><source src="assets/lift-test.mp4" type="video/mp4"></video>
+      <figcaption><strong>Parallel-link lift</strong>I built this lift so students could trace an Arduino command through a transistor driver and a solenoid valve. The valve sends air to either side of the piston to raise or lower the tray.</figcaption>
+      <button class="inspect" type="button" data-photo="lifter" aria-haspopup="dialog">See the lift assembly <span aria-hidden="true">↗</span></button>
+    </figure>
+    <figure><video controls playsinline muted preload="none" poster="assets/air-arm.jpg" aria-label="Silent video of the hinged arm raising and lowering through three cycles"><source src="assets/air-arm.mp4" type="video/mp4"></video>
+      <figcaption><strong>Hinged arm</strong>Watch the point where the piston rod meets the lower side of the arm. As the rod extends, it pushes on the bracket and turns the arm about its hinge.</figcaption>
+      <button class="inspect" type="button" data-photo="arm" aria-haspopup="dialog">See the arm assembly <span aria-hidden="true">↗</span></button>
+    </figure>
+  </div>
+</section>
+<section class="tint" id="acoustics" aria-labelledby="sound-title"><div class="chapter wrap pair sound-lab">
+  <div>
+    <div class="kicker">Instrumentation &nbsp;/&nbsp; Acoustics</div>
+    <h2 id="sound-title">Measuring distance with sound</h2>
+    <p>A stepper motor moves a microphone along a rail toward a fixed speaker. Students compare the transmitted and received signals to see how the phase changes with distance.</p>
+    <p>A higher frequency makes small movements easier to detect, but the phase repeats over a shorter distance. Two positions one wavelength apart give the same phase reading.</p>
+    <div class="switch" role="group" aria-label="Tone frequency">
+      <button type="button" data-khz="1" aria-pressed="true">1 kHz</button>
+      <button type="button" data-khz="2" aria-pressed="false">2 kHz</button>
+      <button type="button" data-khz="4" aria-pressed="false">4 kHz</button>
+    </div>
+    <div class="wavelength"><output id="lambda" aria-live="polite">343 mm</output><span>per full phase cycle</span></div>
+    <div class="scale" aria-hidden="true"><i></i></div>
+    <small>Calculated using a sound speed of 343 m/s. The full scale spans 343 mm.</small>
+  </div>
+  <figure class="rail-view">
+    <img width="1536" height="1152" id="rail-wide" src="assets/rail.jpg" alt="Top view of the long motor-driven screw, orange microphone carriage and fixed speaker at the far right." loading="lazy">
+    <img width="1536" height="1152" id="rail-detail" src="assets/microphone.jpg" alt="Microphone module and microcontroller on the orange carriage facing the fixed speaker." loading="lazy" hidden>
+    <div class="switch" role="group" aria-label="Acoustic apparatus photographs">
+      <button type="button" data-rail="wide" aria-pressed="true">Full rail</button>
+      <button type="button" data-rail="detail" aria-pressed="false">Microphone detail</button>
+    </div>
+    <figcaption id="rail-note" aria-live="polite">The motor at left turns the screw. The orange carriage moves the microphone along the rail.</figcaption>
+  </figure>
+</div></section>
+<dialog id="assembly" aria-labelledby="assembly-name">
+  <div><strong id="assembly-name">Assembly</strong><form method="dialog"><button type="submit" autofocus>Close <span aria-hidden="true">×</span></button></form></div>
+  <img id="assembly-photo" alt="">
+</dialog>
+<footer id="contact"><div class="wrap"><div class="ft"><div><a class="brand" href="index.html"><img width="32" height="24" src="assets/mark.svg" alt="">Navid Golchin</a><p>Charlotte, North Carolina</p></div><div class="links"><a href="mailto:mgolchin@charlotte.edu">mgolchin@charlotte.edu</a><a href="https://www.linkedin.com/in/ngolchin/" target="_blank" rel="noopener">LinkedIn</a><a href="assets/Navid_Golchin_Portfolio.pdf" download>Download portfolio</a></div></div><p class="next">Next project &nbsp; / &nbsp; <a href="traffic-control.html">Predictive highway control</a></p></div></footer>
+</main></body></html>
